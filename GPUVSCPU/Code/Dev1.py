@@ -85,5 +85,5 @@ def main(image_path, warmups=2, trials=7):
 
 if __name__ == "__main__":
     # Change this path to point to your own image
-    IMAGE = "/Users/nehanmohamed/Downloads/Bear.jpg"
+    IMAGE = ""
     main(IMAGE, warmups=2, trials=7)
